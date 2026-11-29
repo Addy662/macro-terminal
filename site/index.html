@@ -216,10 +216,11 @@ h1.page-title{font-family:var(--font-display);font-size:clamp(26px,4vw,34px);fon
 /* ---------- mobile ---------- */
 @media (max-width:860px){
   .app{flex-direction:column}
-  .sidebar{position:sticky;top:0;width:100%;height:auto;flex-direction:row;padding:10px 8px;
+  .sidebar{position:sticky;top:0;width:100%;height:auto;flex:0 0 auto;flex-direction:row;padding:6px 8px;
     border-right:none;border-bottom:1px solid var(--border);overflow-x:auto;z-index:10}
   .brand{display:none}
-  .navbtn{flex-direction:column;gap:4px;font-size:11px;padding:8px 14px;white-space:nowrap}
+  .navbtn{flex-direction:row;gap:6px;font-size:13px;padding:7px 12px;white-space:nowrap}
+  .navbtn svg{width:15px;height:15px}
   .navspacer{display:none}.navfoot{display:none}
   .w900{padding:26px 18px 60px}
 }
